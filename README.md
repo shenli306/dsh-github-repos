@@ -3,6 +3,16 @@
 A DeepSeek Harness bundle that puts a GitHub button in the composer's left action slot
 (`conversation.input.left`).
 
+## Install
+
+```sh
+dsh plugin --profile <profile> add dsh-github-repos
+# or the prebuilt tarball attached to the GitHub release:
+dsh plugin --profile <profile> add https://github.com/shenli306/dsh-github-repos/releases/download/v0.1.0/dsh-github-repos-0.1.0.tgz
+```
+
+Source: <https://github.com/shenli306/dsh-github-repos>
+
 ## Flow
 
 1. Click the GitHub icon next to the composer.
