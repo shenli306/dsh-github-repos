@@ -1,0 +1,17 @@
+# Bundle patch for dsh-github-repos.
+#
+# Mounts the plugin as a profile layer. Uninstall: remove the entry (or toggle
+# it off in the Plugins panel); every route and slot registration is disposed
+# through ctx.effect.
+- insert:
+    - id: github-repos
+      name: dsh-github-repos
+      config:
+        # Where repositories are cloned. '' = <DSH home>/github-repos/<owner>/<repo>
+        # An absolute path pins every clone under that directory.
+        cloneDir: ''
+        # Extra depth for `git clone --depth` (0 = full history).
+        depth: 0
+        # OAuth Device Flow client id ('' = built-in public GitHub CLI client id,
+        # which needs no client secret).
+        oauthClientId: ''

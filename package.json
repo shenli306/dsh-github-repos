@@ -1,0 +1,64 @@
+{
+  "name": "dsh-github-repos",
+  "version": "0.1.0",
+  "description": "Open GitHub repositories as DSH workspaces: a composer button opens a panel where you sign in with GitHub (browser device flow or a pasted PAT), list your repositories, and one click clones the repo locally, registers it as a workspace and opens it for editing.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "locale/*.json"
+  ],
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "github",
+    "git",
+    "clone",
+    "workspace"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shenli306/dsh-github-repos.git"
+  },
+  "homepage": "https://github.com/shenli306/dsh-github-repos#readme",
+  "bugs": {
+    "url": "https://github.com/shenli306/dsh-github-repos/issues"
+  },
+  "author": "shenli306",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  }
+}

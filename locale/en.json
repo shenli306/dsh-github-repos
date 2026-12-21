@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub Repos",
+    "description": "Adds a GitHub button to the left of the composer: paste a PAT, list your repositories, and click one to git clone it locally, register it as a Workspace and open it for editing."
+  }
+}

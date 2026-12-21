@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 仓库",
+    "description": "在输入框左侧加一个 GitHub 按钮：点击打开面板，绑定 GitHub 账号并保存 PAT，列出你的仓库；点某个仓库即通过 git clone 克隆到本地、注册成 Workspace 并打开编辑。"
+  }
+}
